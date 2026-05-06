@@ -54,6 +54,25 @@
 | 29    |                                            [Explore](./29_explore/29_explore.md)                                            |
 | 30    |                                      [Conclusions](./30_conclusions/30_conclusions.md)                                      |
 
+---
+
+## 🚀 React Mastery: 10 Days Beyond
+
+*You conquered 30 days. Now master 10 more. Advanced patterns, best practices, and production-ready skills await.*
+
+| # Day |                                                   Topics                                                    |
+| ----- | :---------------------------------------------------------------------------------------------------------: |
+| 31    | [React Design Patterns](./31_Day_React_Design_Patterns/31_react_design_patterns.md)                         |
+| 32    | [Performance Optimization](./32_Day_Performance_Optimization/32_performance_optimization.md)                 |
+| 33    | [Advanced State Management](./33_Day_Advanced_State_Management/33_advanced_state_management.md)              |
+| 34    | [Error Boundaries](./34_Day_Error_Boundaries/34_error_boundaries.md)                                        |
+| 35    | [Testing Best Practices](./35_Day_Testing/35_testing.md)                                                    |
+| 36    | [Advanced Custom Hooks](./36_Day_Advanced_Custom_Hooks/36_advanced_custom_hooks.md)                          |
+| 37    | [React Suspense & Concurrent Features](./37_Day_React_Suspense/37_react_suspense.md)                        |
+| 38    | [TypeScript with React](./38_Day_TypeScript_With_React/38_typescript_with_react.md)                          |
+| 39    | [Accessibility Best Practices](./39_Day_Accessibility/39_accessibility.md)                                   |
+| 40    | [Production-Ready React](./40_Day_Production_Ready_React/40_production_ready_react.md)                       |
+
 🧡🧡🧡 HAPPY CODING 🧡🧡🧡
 
 <div>

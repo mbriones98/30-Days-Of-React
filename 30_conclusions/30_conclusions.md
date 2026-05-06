@@ -14,7 +14,7 @@
 
 </div>
 
-[<< Day 29](../29_explore/29_explore.md)
+[<< Day 29](../29_explore/29_explore.md) | [Day 31 >>](../31_Day_React_Design_Patterns/31_react_design_patterns.md)
 
 ![30 Days of React banner](../images/30_days_of_react_banner_day_30.jpg)
 
@@ -26,8 +26,18 @@ You have been learning and coding for the last 30 days and you made it to this d
 ## Testimony
 Now it is time to express your thoughts about the Author and 30DaysOfReact. You can leave your testimonial on this [link](https://testimonify.herokuapp.com/)
 
+---
+
+## 🚀 Ready for More? React Mastery: 10 Days Beyond
+
+If you've completed all 30 days, congratulations! But your journey doesn't have to end here. We've prepared a 10-day advanced extension covering React design patterns, performance optimization, testing, TypeScript, accessibility, and production deployment. Take your skills from intermediate to expert level.
+
+[Continue to Day 31: React Design Patterns >>](../31_Day_React_Design_Patterns/31_react_design_patterns.md)
+
+---
+
 # Exercises
 
 🎉 CONGRATULATIONS ! 🎉
 
-[<< Day 29](../29_explore/29_explore.md)
+[<< Day 29](../29_explore/29_explore.md) | [Day 31 >>](../31_Day_React_Design_Patterns/31_react_design_patterns.md)

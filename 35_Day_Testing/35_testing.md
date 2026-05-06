@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 34](../34_Day_Error_Boundaries/34_error_boundaries.md) | [Day 36>>](../36_Day_Advanced_Custom_Hooks/36_advanced_custom_hooks.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_35.jpg)
 
 - [Testing Best Practices](#testing-best-practices)
   - [Testing Philosophy](#testing-philosophy)

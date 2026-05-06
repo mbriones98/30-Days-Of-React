@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 37](../37_Day_React_Suspense/37_react_suspense.md) | [Day 39>>](../39_Day_Accessibility/39_accessibility.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_38.jpg)
 
 - [TypeScript with React](#typescript-with-react)
   - [Why TypeScript with React](#why-typescript-with-react)

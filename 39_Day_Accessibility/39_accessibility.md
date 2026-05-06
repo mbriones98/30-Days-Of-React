@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 38](../38_Day_TypeScript_With_React/38_typescript_with_react.md) | [Day 40>>](../40_Day_Production_Ready_React/40_production_ready_react.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_39.jpg)
 
 - [Accessibility (a11y) Best Practices](#accessibility-a11y-best-practices)
   - [Why Accessibility Matters](#why-accessibility-matters)

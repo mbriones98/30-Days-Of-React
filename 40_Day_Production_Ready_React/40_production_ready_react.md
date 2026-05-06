@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 39](../39_Day_Accessibility/39_accessibility.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_40.jpg)
 
 - [Production-Ready React](#production-ready-react)
   - [Production Build Optimization](#production-build-optimization)

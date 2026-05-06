@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 33](../33_Day_Advanced_State_Management/33_advanced_state_management.md) | [Day 35>>](../35_Day_Testing/35_testing.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_34.jpg)
 
 - [Error Boundaries](#error-boundaries)
   - [What Are Error Boundaries](#what-are-error-boundaries)

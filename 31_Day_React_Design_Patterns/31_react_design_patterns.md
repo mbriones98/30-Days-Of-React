@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 30](../30_conclusions/30_conclusions.md) | [Day 32>>](../32_Day_Performance_Optimization/32_performance_optimization.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_31.jpg)
 
 - [React Design Patterns](#react-design-patterns)
   - [Compound Components Pattern](#compound-components-pattern)

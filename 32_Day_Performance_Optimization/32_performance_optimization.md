@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 31](../31_Day_React_Design_Patterns/31_react_design_patterns.md) | [Day 33>>](../33_Day_Advanced_State_Management/33_advanced_state_management.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_32.jpg)
 
 - [Performance Optimization](#performance-optimization)
   - [React.memo for Preventing Unnecessary Re-renders](#reactmemo-for-preventing-unnecessary-re-renders)
@@ -138,6 +136,8 @@ const UserCard = memo(
   }
 )
 ```
+
+> **Note:** Be careful with custom comparison functions that ignore function props like `onSelect`. If the parent component re-creates `onSelect` on each render (without wrapping it in `useCallback`), this comparison will prevent the component from receiving the updated callback, leading to stale closures. The component would continue calling an outdated version of `onSelect` that may reference old state or props. Only use this pattern when you are certain the ignored props are stable.
 
 ## useMemo for Expensive Computations
 

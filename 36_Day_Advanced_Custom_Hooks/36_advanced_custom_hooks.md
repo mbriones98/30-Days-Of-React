@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 35](../35_Day_Testing/35_testing.md) | [Day 37>>](../37_Day_React_Suspense/37_react_suspense.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_36.jpg)
 
 - [Advanced Custom Hooks](#advanced-custom-hooks)
   - [Hook Composition Patterns](#hook-composition-patterns)

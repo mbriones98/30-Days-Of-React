@@ -9,14 +9,12 @@
 
 <sub>Author:
 <a href="https://www.linkedin.com/in/asabeneh/" target="_blank">Asabeneh Yetayeh</a><br>
-<small> October, 2020</small>
+<small> January, 2025</small>
 </sub>
 
 </div>
 
 [<< Day 36](../36_Day_Advanced_Custom_Hooks/36_advanced_custom_hooks.md) | [Day 38>>](../38_Day_TypeScript_With_React/38_typescript_with_react.md)
-
-![30 Days of React banner](../images/30_days_of_react_banner_day_37.jpg)
 
 - [React Suspense and Concurrent Features](#react-suspense-and-concurrent-features)
   - [Concurrent React Overview](#concurrent-react-overview)
@@ -256,6 +254,8 @@ function Dashboard() {
 ```
 
 ### Coordinating Loading States with SuspenseList
+
+> **Warning: SuspenseList is NOT available in any stable React release.** It was part of early concurrent mode experiments but was not included in React 18 or React 19 stable. There is no guaranteed timeline for this API to ship, and attempting to import `SuspenseList` from current React versions will throw an error. The following example is included for educational awareness of potential future APIs only. Do not use this in production code.
 
 `SuspenseList` (experimental) helps coordinate the reveal order of multiple Suspense boundaries:
 
